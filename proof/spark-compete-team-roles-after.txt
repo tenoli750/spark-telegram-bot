@@ -1,0 +1,25 @@
+[25/5/2026  03:25] User:
+Spark Compete QA: Ask Spark how a one-device, three-person team should
+coordinate. Check researcher, tester, and PR-operator roles without sharing
+secrets or accounts.
+
+[25/5/2026  03:25] Spark:
+Use one device, three roles, one credential holder.
+
+Roles
+
+• Researcher
+Finds public docs, examples, risks, and options. Shares a short brief with links, findings, recommendation, and unknowns.
+
+• Tester
+Runs the app/tests when handed the device. Shares pass/fail, repro steps, redacted screenshots, and exact branch/version tested.
+
+• PR-operator
+Uses the authenticated GitHub session to create/update the branch, open/update the PR, and respond to review. Maintainers and repo policy decide merge.
+
+Boundary
+
+• Do not share GitHub accounts, private accounts, bot tokens, `.env` files, API keys, raw logs, SSH keys, or browser sessions.
+• Safe proof: redacted screenshots, public links, sanitized error summaries, repro steps, test result summaries, and public-safe commit/PR links.
+
+Rule: teammates share findings and proof, not accounts or secrets.
