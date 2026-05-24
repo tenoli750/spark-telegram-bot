@@ -1,0 +1,20 @@
+After proof for the Spark Compete team-role boundary fix.
+
+Focused test:
+node node_modules/ts-node/dist/bin.js tests/llmProvider.test.ts
+
+Relevant passing assertion:
+ok - system prompt keeps Spark Compete PR role boundaries precise
+
+Build:
+npm run build
+
+Result:
+TypeScript build completed successfully.
+
+Live Telegram after proof:
+Requires maintainer/lab deployment of the patched bot, then rerun the same Telegram prompt:
+"Ask Spark how a one-device, three-person team should coordinate. Check researcher, tester, and PR-operator roles without sharing secrets or accounts."
+
+Expected live reply after deployment:
+The PR manager may open and update the PR and respond to review, but should not be described as owning merge. Maintainers and repo policy decide merge, publish, or acceptance.
